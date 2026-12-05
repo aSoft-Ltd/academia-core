@@ -3,9 +3,9 @@ package academia.schemes.authentication
 import academia.authentication.SignInParams
 
 class AuthenticationLogMessages {
-    fun signIn(params: SignInParams) = "Signing ${params.account} in"
+    fun signIn(params: SignInParams) = "Signing ${params.email} in"
 
-    fun deleteAccount(params: SignInParams) = "Deleting account ${params.account}"
+    fun deleteAccount(params: SignInParams) = "Deleting account ${params.email}"
 
     val password by lazy { Password() }
 

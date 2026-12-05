@@ -4,6 +4,6 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 data class SignInParams(
-    var account: String?,
+    var email: String?,
     var password: String?
 )

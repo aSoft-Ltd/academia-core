@@ -1,5 +1,5 @@
 plugins {
-    alias(androidx.plugins.library) apply false
+    alias(androidx.plugins.library.multi.platform) apply false
     alias(kotlinz.plugins.root.multiplatform) apply false
     alias(kotlinz.plugins.root.serialization) apply false
     alias(kotlinz.plugins.compose) apply false

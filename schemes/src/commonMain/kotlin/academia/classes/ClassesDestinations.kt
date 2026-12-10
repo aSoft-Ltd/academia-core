@@ -42,6 +42,8 @@ class ClassesDestinations(prefix: String, private val root: String) {
             fun attendance() = "$prefix/attendance"
             fun questions() = "$prefix/questions"
             fun question(uid: String) = QuestionDestinations(this.prefix, "questions/$uid")
+            fun exams() = "$prefix/exams"
+            fun exam(uid: String) = ExamDestinations(this.prefix, "exams/$uid")
             fun routes() = "$root/*"
             fun isolated() = SubjectDestinations("", root)
 

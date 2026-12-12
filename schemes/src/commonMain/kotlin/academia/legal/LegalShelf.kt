@@ -2,6 +2,7 @@ package academia.legal
 
 import kotlinx.rpc.annotations.Rpc
 
+
 @Rpc
 interface LegalShelf {
     suspend fun latest(): Document

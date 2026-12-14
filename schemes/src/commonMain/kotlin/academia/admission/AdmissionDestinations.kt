@@ -1,30 +1,24 @@
 package academia.admission
 
-import academia.admission.bulk.AdmittedDestinations
-import academia.admission.bulk.AttendedDestinations
-import academia.admission.bulk.BookedDestinations
-import academia.admission.bulk.EnrollDestinations
-import academia.admission.bulk.InvitedDestinations
-import academia.admission.bulk.RejectedDestinations
-import academia.admission.bulk.RemindedDestinations
+import academia.admission.bulk.ReviewDestinations
 
 class AdmissionDestinations(prefix: String, private val root: String) {
     private val prefix by lazy { if (prefix.isEmpty()) "" else "$prefix/$root" }
     fun home() = prefix
     fun invited() = "$prefix/invited"
-    val invited by lazy { InvitedDestinations(this.prefix, "invited") }
+    val invited by lazy { ReviewDestinations(this.prefix, "invited") }
     fun attended() = "$prefix/attended"
-    val attended by lazy { AttendedDestinations(this.prefix, "attended") }
+    val attended by lazy { ReviewDestinations(this.prefix, "attended") }
     fun booked() = "$prefix/booked"
-    val booked by lazy { BookedDestinations(this.prefix, "booked") }
+    val booked by lazy { ReviewDestinations(this.prefix, "booked") }
     fun enrolled() = "$prefix/enrolled"
-    val enrolled by lazy { EnrollDestinations(this.prefix, "enrolled") }
+    val enrolled by lazy { ReviewDestinations(this.prefix, "enrolled") }
     fun admitted() = "$prefix/admitted"
-    val admitted by lazy { AdmittedDestinations(this.prefix, "admitted") }
+    val admitted by lazy { ReviewDestinations(this.prefix, "admitted") }
     fun rejected() = "$prefix/rejected"
-    val rejected by lazy { RejectedDestinations(this.prefix, "rejected") }
+    val rejected by lazy { ReviewDestinations(this.prefix, "rejected") }
     fun reminded() = "$prefix/reminded"
-    val reminded by lazy { RemindedDestinations(this.prefix, "reminded") }
+    val reminded by lazy { ReviewDestinations(this.prefix, "reminded") }
     fun adverts() = "$prefix/adverts"
     fun applicants() = "$prefix/applicants"
     fun opportunities() = "$prefix/opportunities"
